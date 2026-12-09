@@ -1071,6 +1071,60 @@
     .b2c-features li.no::before { content: '✗'; color: rgba(48,48,46,0.35); }
     .b2c-features li.no span { text-decoration: line-through; color: rgba(48,48,46,0.45); }
 
+    /* ===== ESCALA — SESIÓN INDIVIDUAL BANNER ===== */
+    .escala-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      margin-top: 2rem;
+      padding: 2rem;
+      background: var(--color-dark-block);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 16px;
+      box-shadow: 0 0 30px rgba(202,209,43,0.18);
+      text-align: left;
+    }
+    .escala-content { flex: 1; min-width: 0; }
+    .escala-tag {
+      display: inline-block;
+      background: var(--color-accent);
+      color: var(--color-dark-block);
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      padding: 0.4rem 1.2rem;
+      border-radius: 100px;
+      margin-bottom: 1rem;
+    }
+    .escala-title { color: #ffffff; font-size: 1.35rem; line-height: 1.3; margin-bottom: 0.5rem; }
+    .escala-desc { color: rgba(255,255,255,0.75); font-size: 0.9rem; }
+    .escala-features {
+      list-style: none;
+      margin-top: 1.2rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.8rem 1.5rem;
+    }
+    .escala-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.75);
+    }
+    .escala-features li::before { content: '✓'; color: var(--color-accent); font-weight: 700; flex-shrink: 0; }
+    .escala-cta {
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 1rem;
+      text-align: right;
+    }
+    .escala-price-main { font-size: 2.5rem; font-weight: 800; color: #ffffff; line-height: 1.1; }
+    .escala-price-info { color: rgba(255,255,255,0.65); font-size: 0.85rem; margin-top: 0.3rem; }
+
     .testimonials { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.13rem; }
 
     /* Timeline Accordion B2B */
@@ -1535,6 +1589,11 @@
       .radial-sat.sat-top::before { height: 18px; }
       .radial-line { display: none; }
       .pricing-grid { grid-template-columns: 1fr; }
+      .escala-banner { flex-direction: column; align-items: stretch; gap: 1.5rem; padding: 1.5rem 1.25rem; }
+      .escala-features { grid-template-columns: 1fr; }
+      .escala-cta { align-items: stretch; text-align: left; }
+      .escala-price-info { text-align: left; }
+      .escala-cta .btn { width: 100%; text-align: center; padding: 0.9rem; }
       .pricing-card.featured { transform: none; }
       .pricing-card.featured:hover { transform: translateY(-4px); }
       .btn-outline, .btn-outline-purple { margin-left: 0; margin-top: 0.8rem; display: inline-block; }
@@ -1946,6 +2005,26 @@
           </ul>
           <a href="https://api.whatsapp.com/send?phone=5491150268149" class="btn" target="_blank">Quiero empezar mi camino</a>
         </div>
+      </div>
+    </div>
+    <div class="escala-banner">
+      <div class="escala-content">
+        <span class="escala-tag">SESIÓN INDIVIDUAL</span>
+        <h4 class="escala-title">¿Todavía no sabés si necesitás el programa completo? Empezá con una sesión.</h4>
+        <p class="escala-desc">Escala · Sesión de consultoría 1:1. Elegí un módulo (CV, LinkedIn, simulacro de entrevista, habilidades blandas o rumbo profesional) y trabajalo conmigo en 60 minutos.</p>
+        <ul class="escala-features">
+          <li>Sesión 1:1 por videollamada de 60'</li>
+          <li>Entregable del módulo trabajado</li>
+          <li>Grabación de la sesión</li>
+          <li>Informe con próximos pasos · PDF</li>
+        </ul>
+      </div>
+      <div class="escala-cta">
+        <div class="escala-price">
+          <div class="escala-price-main">$60.000</div>
+          <p class="escala-price-info">Pago único · contado o transferencia</p>
+        </div>
+        <a href="https://api.whatsapp.com/send?phone=5491150268149&text=Hola%20Dani%2C%20quiero%20reservar%20una%20sesi%C3%B3n%20de%20consultor%C3%ADa%20Escala" class="btn" target="_blank">Quiero mi sesión</a>
       </div>
     </div>
   </section>
