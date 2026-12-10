@@ -1414,9 +1414,9 @@
     .how-works-content { flex: 1.4; min-width: 0; }
     .how-works p { color: rgba(255,255,255,0.75); font-size: 1rem; max-width: 900px; }
     .how-works-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.9rem; max-width: 900px; }
-    .how-works-list li { display: flex; gap: 0.8rem; align-items: flex-start; color: rgba(255,255,255,0.75); font-size: 1rem; line-height: 1.7; text-align: left; text-align: justify; text-justify: inter-word; }
+    .how-works-list li { display: flex; gap: 0.8rem; align-items: flex-start; color: rgba(255,255,255,0.75); font-size: 1rem; line-height: 1.7; text-align: left; }
     .how-works-list li::before { content: '✓'; flex-shrink: 0; color: var(--color-accent); font-weight: 800; margin-top: 0.15rem; }
-    .how-works-list strong { color: #ffffff; }
+    .how-works-list strong { color: #ffffff; flex: 0 0 9.5rem; }
     .how-works-img {
       width: 320px;
       height: 240px;
@@ -1594,6 +1594,8 @@
       .escala-cta { align-items: stretch; text-align: left; }
       .escala-price-info { text-align: left; }
       .escala-cta .btn { width: 100%; text-align: center; padding: 0.9rem; }
+      .how-works-list li { display: block; }
+      .how-works-list li::before { margin-right: 0.6rem; }
       .pricing-card.featured { transform: none; }
       .pricing-card.featured:hover { transform: translateY(-4px); }
       .btn-outline, .btn-outline-purple { margin-left: 0; margin-top: 0.8rem; display: inline-block; }
