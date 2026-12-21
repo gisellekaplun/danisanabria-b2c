@@ -1,6 +1,6 @@
-# Daniela Sanabria — Mentoría Laboral para jóvenes profesionales
+# Daniela Sanabria — Mentoría Laboral en RRHH
 
-Landing page para Daniela Sanabria, mentora laboral individual para jóvenes profesionales.
+Daniela Sanabria, mentora laboral individual para mujeres profesionales.
 
 ## Estructura
 
