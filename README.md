@@ -1,4 +1,4 @@
-# Daniela Sanabria — Mentoría Laboral en RRHH
+# Daniela Sanabria — Mentoría en RRHH
 
 Daniela Sanabria, mentora laboral individual para mujeres profesionales.
 
